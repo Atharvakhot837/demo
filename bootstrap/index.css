@@ -1,0 +1,14 @@
+img:hover{
+    
+    box-shadow: 2px 2px 17px rgb(216, 11, 11),-2px -2px 17px rgb(232, 13, 13);
+}
+
+
+img{
+    transition: all ease 1s;
+}
+
+#mycard:hover{
+    box-shadow: 2px 2px 17px rgb(216, 11, 11),-2px -2px 17px rgb(232, 13, 13);
+
+}

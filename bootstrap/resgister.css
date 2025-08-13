@@ -1,0 +1,15 @@
+label{
+    font-weight: bold;
+}
+.textarea1{
+    font:10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flexbox;
+    margin: 10px;
+    width: fit-content;
+    border:2px solid black;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding: auto
+    ;
+}
